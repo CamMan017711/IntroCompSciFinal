@@ -106,7 +106,7 @@ def bonesmashed():
     calculateBoneSmash()
 
 def checkShopPurchase():
-    for 
+    for button in clavButtons:
 
 def shopWindowChange(mouse):
     global currentTab
