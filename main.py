@@ -49,14 +49,16 @@ clavicular = [
     [
         "clavicular1",
         CircleButton(Point(600, 250), 50, "./images/clav1.png"),
-        1, 
+        1,
+        0,
         True, #on screen
         True #purchased
     ],
     [
         "clavicular2",
         CircleButton(Point(600, 250), 50, "./images/Shop1.png"),
-        4, 
+        4,
+        50, 
         False,
         False
     ]
@@ -105,9 +107,13 @@ def calculateBoneSmash():
 def bonesmashed():
     calculateBoneSmash()
 
-def checkShopPurchase():
-    for button in clavButtons:
+def buyClavButton(clavName, mouse):
+    for clav in clavButtons:
+        if clav.clicked(mouse) and clavicular[1][3] <= TotalMoney:
 
+
+
+        
 def shopWindowChange(mouse):
     global currentTab
 
